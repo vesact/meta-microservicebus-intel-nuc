@@ -275,14 +275,6 @@ for types in bzImage zImage vmlinux vmlinuz fitImage; do
     done
 done
 
-echo ""
-echo "****************************************"
-echo " CONSOLE...press CTRL+D if all is ok"
-echo "****************************************"
-echo ""
-/bin/bash
-echo end console
-
 umount /boot
 
 sync
